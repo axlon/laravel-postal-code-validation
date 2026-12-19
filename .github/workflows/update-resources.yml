@@ -36,7 +36,7 @@ jobs:
         run: composer build
 
       - name: Create or update pull request
-        uses: peter-evans/create-pull-request@v8.1.3
+        uses: peter-evans/create-pull-request@v8.1.4
         with:
           branch: automation/update-resources
           delete-branch: true
