@@ -81,6 +81,11 @@ class PostalCodeValidatorTest extends TestCase
         self::assertTrue($this->validator->isValid('1234 AB', 'nl'));
     }
 
+    public function testTrailingNewlineIsInvalid(): void
+    {
+        self::assertFalse($this->validator->isValid("1234 AB\n", 'NL'));
+    }
+
     /**
      * Test whether null patterns match any value.
      *

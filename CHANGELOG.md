@@ -20,3 +20,7 @@
 - Removed validation pattern overrides
 - Removed the `postal_code_for` and `postal_code_with` validation rules, use `postal_code` instead
 - Removed the `:examples` error message placeholder
+
+### Fixed
+
+- Validation now rejects trailing newlines

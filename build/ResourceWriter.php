@@ -48,7 +48,7 @@ final class ResourceWriter
                 continue;
             }
 
-            $patterns[$key] = "/^(?:{$country['zip']})$/i";
+            $patterns[$key] = "/^(?:{$country['zip']})\\z/i";
 
             if (isset($country['zipex'])) {
                 $examples[$key] = explode(',', $country['zipex'])[0];
