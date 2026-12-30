@@ -24,7 +24,6 @@
         "illuminate/validation": "^12.0 || ^13.0"
     },
     "require-dev": {
-        "guzzlehttp/guzzle": "^7.8",
         "orchestra/testbench": "^10.0 || ^11.0",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^2.3",
@@ -34,7 +33,9 @@
         "phpunit/phpunit": "^11.5 || ^12.5 || ^13.4",
         "slevomat/coding-standard": "^8.25",
         "squizlabs/php_codesniffer": "^4.0",
-        "symfony/var-exporter": "^4.0 || ^5.0 || ^6.0 || ^7.0"
+        "symfony/http-client": "^7.4",
+        "symfony/var-exporter": "^4.0 || ^5.0 || ^6.0 || ^7.0",
+        "webmozart/assert": "^2.6"
     },
     "autoload": {
         "psr-4": {
@@ -43,6 +44,7 @@
     },
     "autoload-dev": {
         "psr-4": {
+            "Axlon\\PostalCodeValidation\\Build\\": "build/",
             "Tests\\": "tests/"
         }
     },
@@ -54,7 +56,7 @@
         "sort-packages": true
     },
     "scripts": {
-        "build": "@php bin/build"
+        "build": "Axlon\\PostalCodeValidation\\Build\\ComposerScripts::build"
     },
     "extra": {
         "laravel": {
