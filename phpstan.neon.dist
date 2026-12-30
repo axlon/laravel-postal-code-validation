@@ -1,11 +1,10 @@
 includes:
     - phar://phpstan.phar/conf/bleedingEdge.neon
-    - phpstan-baseline.neon
 
 parameters:
     level: 10
     paths:
-        - bin/build
+        - build
         - src
         - tests
     ignoreErrors:
